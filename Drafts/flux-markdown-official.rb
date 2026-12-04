@@ -1,6 +1,6 @@
 cask "flux-markdown" do
-  version "1.62.932"
-  sha256 "c4303697330287a164f78a28c1864ab9ad01140b8e28f677a3b003ce5ce36e93"
+  version "1.64.942"
+  sha256 "fdbf557c57c1c303cd30c2b5c731b8c0a222b56c8c6bc948111867d966010504"
 
   url "https://github.com/xykong/flux-markdown/releases/download/v#{version}/FluxMarkdown.dmg"
   name "FluxMarkdown"
