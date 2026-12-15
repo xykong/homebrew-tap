@@ -1,17 +1,17 @@
 class MacosSensorExporter < Formula
   desc "Prometheus exporter for macOS hardware sensors"
   homepage "https://github.com/xykong/macos-sensor-exporter"
-  version "1.1.1"
+  version "2.0.0"
   license "MIT"
 
   on_arm do
-    url "https://github.com/xykong/macos-sensor-exporter/releases/download/v1.1.1/macos-sensor-exporter_1.1.1_Darwin_arm64.tar.gz"
-    sha256 "38018a3f40fa29722a0654eaf7320974625056fd84ce3fc09f9b09d3f9219872"
+    url "https://github.com/xykong/macos-sensor-exporter/releases/download/v2.0.0/macos-sensor-exporter_2.0.0_Darwin_arm64.tar.gz"
+    sha256 "af35395d99c905fe9b8d463a51a8566b33af50c9efc50b728f58c66bb742ab5a"
   end
 
   on_intel do
-    url "https://github.com/xykong/macos-sensor-exporter/releases/download/v1.1.1/macos-sensor-exporter_1.1.1_Darwin_x86_64.tar.gz"
-    sha256 "4824d1443f6ca2c39f27b100ed80b7a6441f038db478d84426f89df5d51e3dc2"
+    url "https://github.com/xykong/macos-sensor-exporter/releases/download/v2.0.0/macos-sensor-exporter_2.0.0_Darwin_x86_64.tar.gz"
+    sha256 "60617b2b0dc96972a4c46a1dcde8071976f033a6ed36bcbdb3d43b8acc5aab75"
   end
 
   depends_on :macos
